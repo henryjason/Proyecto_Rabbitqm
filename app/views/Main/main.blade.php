@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 	<meta charset="UTF-8">
-	<title>Laravel PHP Framework</title>
+	<title>Conversion de Audio y Video</title>
 	
 
 </head>
@@ -20,13 +20,13 @@
 ) )}}
 
 
-{{Form::select('formato', array('mp3' => 'MP3', 'wav' => 'WAV', 'ogg' => 'OGG', 'aac' => 'AAC', 'ac3' => 'AC3', 'wma' => 'WMA'), 'mp3')}}
+{{Form::select('formato', array('mp3' => 'MP3', 'wav' => 'WAV', 'ogg' => 'OGG', 'aac' => 'AAC', 'ac3' => 'AC3', 'wma' => 'WMA', 'mp4' => 'MP4', 'avi' => 'AVI', 'mkv' => 'MKV', 'mov' => 'MOV', 'wmv' => 'WMV', 'flv' => 'FLV', 'webm' => 'WEBM'), 'mp3')}}
 
 <br><br>
 
 {{ Form::file('archivo')}}
 <br><br>
-{{ Form::submit('SUBIR ARCHVO') }}
+{{ Form::submit('SUBIR ARCHIVO') }}
 
 {{ Form::close()}}     
 

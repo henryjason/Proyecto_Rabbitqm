@@ -12,7 +12,7 @@ class MainController extends \BaseController {
 
 
          
-		$this->layout->titulo = 'Conversion de Archivos';
+		$this->layout->titulo = 'Conversion de Audio y Video';
 		return $this->layout->nest('content', 'Main.main', array('music' => null));
 		//return View::make('Main.main');
 	}
@@ -37,18 +37,18 @@ class MainController extends \BaseController {
           $extension = $file->getClientOriginalExtension();
           //$type = $file->getMimeType();
 
-                   if($extension == 'mp3' || $extension == 'wav' || $extension == 'ogg' || $extension == 'wma' || $extension == 'ac3' || $extension == 'aac' || $extension == 'rm'){
+                   if($extension == 'mp3' || $extension == 'wav' || $extension == 'ogg' || $extension == 'wma' || $extension == 'ac3' || $extension == 'aac' || $extension == 'rm' || $extension == 'mp4' || $extension == 'avi' || $extension == 'mkv' || $extension == 'mov' || $extension == 'wmv' || $extension == 'flv' || $extension == 'webm' || $extension == 'm4v') {
                         // $name = $file->getClientOriginalName();
                          $name = $auto_string.'.'.$extension;
                          $file->move( 'public/Upload_Files/', $name);
                     }else{
                          
-                    	$this->layout->titulo = 'Conversion de Archivos';
+                    	$this->layout->titulo = 'Conversion de Audio y Video';
 		                return $this->layout->nest('content', 'Main.main', array('music' => null));
                     }
 
     }else{
-    	$this->layout->titulo = 'Conversion de Archivos';
+    	$this->layout->titulo = 'Conversion de Audio y Video';
 		return $this->layout->nest('content', 'Main.main', array('music' => null));
     }
 
@@ -76,7 +76,7 @@ class MainController extends \BaseController {
 		  ModelCola::cola($json_music);
           
 	   
-	      $this->layout->titulo = 'Conversion';
+	      $this->layout->titulo = 'Conversion de Audio y Video';
 	  	return $this->layout->nest('content', 'Main.main', array('music' =>  $music));	
 
 	}
